@@ -1,0 +1,20 @@
+.background{
+    background: rgba(0, 0, 0, 0.8);
+    height: auto;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    padding: min(100px, 12%) 5%;
+    h1{
+        color: #ffffff;
+    }
+}
+
+.movies{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 270px), 1fr));
+    justify-content: center;
+    gap: 40px;
+    margin: 20px 0px;
+}

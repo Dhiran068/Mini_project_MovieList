@@ -4,6 +4,15 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 ## Available Scripts
 
+:root {
+  --color-primary: #1e88e5;     
+  --color-secondary: #ff4081;   
+  --color-accent: #ffca28;     
+  --color-background: #f5f5f5;  
+  --color-text: #212121;        
+}
+
+
 In the project directory, you can run:
 
 ### `npm start`
